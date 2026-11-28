@@ -3,8 +3,8 @@
 
 Bilingual (Tamil & English) Receipts and Charges (`வரவுகள் / வழங்கல்கள்`) cooperative audit suite for Primary Milk Producers Cooperative Societies (MPCS) across Windows Desktop, Linux/macOS (JVM), and Android.
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-15803d?style=for-the-badge)](https://github.com/Imagiyy/rcgenerator-releases/releases/tag/v1.0.0)
-[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20JVM%20%7C%20Android-2563eb?style=for-the-badge)](https://github.com/Imagiyy/rcgenerator-releases/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-15803d?style=for-the-badge)](https://github.com/Imagiyy/MPCS-Receipts-Charges-Desktop-Android/releases/tag/v1.0.0)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20JVM%20%7C%20Android-2563eb?style=for-the-badge)](https://github.com/Imagiyy/MPCS-Receipts-Charges-Desktop-Android/releases/latest)
 [![Arithmetic](https://img.shields.io/badge/Math-BigDecimal%20(Scale%202)-0f766e?style=for-the-badge)](#key-features)
 [![License](https://img.shields.io/badge/License-Freeware-475569?style=for-the-badge)](#license--contact)
 
@@ -20,14 +20,14 @@ Bilingual (Tamil & English) Receipts and Charges (`வரவுகள் / வ�
 
 ## ⚡ Quickstart & Downloads (`v1.0.0`)
 
-Download your package from [GitHub Releases v1.0.0](https://github.com/Imagiyy/rcgenerator-releases/releases/tag/v1.0.0) and launch directly:
+Download your package from [GitHub Releases v1.0.0](https://github.com/Imagiyy/MPCS-Receipts-Charges-Desktop-Android/releases/tag/v1.0.0) and launch directly:
 
 | Platform | Package | Size | When to Use | Download |
 | :--- | :--- | ---: | :--- | :--- |
-| **Windows** | `RCGenerator.exe` | 9.97 MiB | Standalone desktop executable (requires JRE 17+) | [Download .exe](https://github.com/Imagiyy/rcgenerator-releases/releases/download/v1.0.0/RCGenerator.exe) |
-| **Windows** | `RCGenerator-Windows-1.0.0.zip` | 9.35 MiB | Complete bundle with `.exe`, `.bat` Java checker & `.jar` | [Download .zip](https://github.com/Imagiyy/rcgenerator-releases/releases/download/v1.0.0/RCGenerator-Windows-1.0.0.zip) |
-| **Cross-Platform** | `RCGenerator-standalone-1.0.0.jar` | 9.91 MiB | Runnable Fat JAR for Windows / Linux / macOS | [Download .jar](https://github.com/Imagiyy/rcgenerator-releases/releases/download/v1.0.0/RCGenerator-standalone-1.0.0.jar) |
-| **Android** | `app-release.apk` | 12.75 MiB | Android phones & tablets (Android 8.0+) | [Download .apk](https://github.com/Imagiyy/rcgenerator-releases/releases/download/v1.0.0/app-release.apk) |
+| **Windows** | `RCGenerator.exe` | 9.97 MiB | Standalone desktop executable (requires JRE 17+) | [Download .exe](https://github.com/Imagiyy/MPCS-Receipts-Charges-Desktop-Android/releases/download/v1.0.0/RCGenerator.exe) |
+| **Windows** | `RCGenerator-Windows-1.0.0.zip` | 9.35 MiB | Complete bundle with `.exe`, `.bat` Java checker & `.jar` | [Download .zip](https://github.com/Imagiyy/MPCS-Receipts-Charges-Desktop-Android/releases/download/v1.0.0/RCGenerator-Windows-1.0.0.zip) |
+| **Cross-Platform** | `RCGenerator-standalone-1.0.0.jar` | 9.91 MiB | Runnable Fat JAR for Windows / Linux / macOS | [Download .jar](https://github.com/Imagiyy/MPCS-Receipts-Charges-Desktop-Android/releases/download/v1.0.0/RCGenerator-standalone-1.0.0.jar) |
+| **Android** | `app-release.apk` | 12.75 MiB | Android phones & tablets (Android 8.0+) | [Download .apk](https://github.com/Imagiyy/MPCS-Receipts-Charges-Desktop-Android/releases/download/v1.0.0/app-release.apk) |
 
 ```bash
 # Run the cross-platform desktop Fat JAR (requires Java 17+)
@@ -70,5 +70,5 @@ Dashboard · Society Setup · Milk Stock Accounting · Day Book Credit (Part 1) 
 **Freeware — All Rights Reserved © 2026 [Imagiyy](https://github.com/Imagiyy).**  
 This public repository hosts compiled binary releases and documentation only (source code is maintained privately).
 
-- **Bug Reports & Requests:** Open an issue in [Imagiyy/rcgenerator-releases/issues](https://github.com/Imagiyy/rcgenerator-releases/issues)
+- **Bug Reports & Requests:** Open an issue in [Imagiyy/MPCS-Receipts-Charges-Desktop-Android/issues](https://github.com/Imagiyy/MPCS-Receipts-Charges-Desktop-Android/issues)
 - **Direct Contact:** [zuwiabrar@gmail.com](mailto:zuwiabrar@gmail.com)
